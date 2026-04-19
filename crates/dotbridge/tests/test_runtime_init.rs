@@ -34,13 +34,13 @@ fn runtime_bootstrap_dir_exists() {
 fn runtime_config_reflects_settings() {
     let runtime = DotBridgeRuntime::with_config(DotBridgeConfig {
         debug: true,
-        target_framework: Some("net8.0".into()),
+        target_framework: Some("net10.0".into()),
         ..Default::default()
     })
     .unwrap();
 
     assert!(runtime.config().debug);
-    assert_eq!(runtime.config().target_framework.as_deref(), Some("net8.0"));
+    assert_eq!(runtime.config().target_framework.as_deref(), Some("net10.0"));
 }
 
 #[test]

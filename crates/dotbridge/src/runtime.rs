@@ -124,7 +124,7 @@ pub struct DotBridgeConfig {
     /// Path to a `.runtimeconfig.json` file.
     /// If not set, a temporary one will be generated.
     pub runtime_config_path: Option<String>,
-    /// Target .NET framework version (e.g., "net8.0"). Default: auto-detect.
+    /// Target .NET framework version (e.g., "net10.0"). Default: auto-detect.
     pub target_framework: Option<String>,
     /// Path to the bootstrap assembly directory.
     pub bootstrap_dir: Option<String>,
@@ -415,7 +415,7 @@ impl DotBridgeRuntime {
 
         // 3. Detect installed runtime version
         let version = Self::detect_runtime_version();
-        let tfm = config.target_framework.as_deref().unwrap_or("net8.0");
+        let tfm = config.target_framework.as_deref().unwrap_or("net10.0");
 
         let config_content = format!(
             r#"{{
@@ -457,6 +457,6 @@ impl DotBridgeRuntime {
                 return v;
             }
         }
-        "8.0.0".to_string()
+        "10.0.0".to_string()
     }
 }

@@ -59,7 +59,7 @@ dotbridge lets you write inline C# (or load pre-compiled .NET assemblies) and ca
 ## Requirements
 
 - **Rust** 1.70+
-- **.NET SDK** 8.0+ (or any installed .NET runtime 6.0+)
+- **.NET SDK** 10.0+ (or any installed .NET runtime 6.0+)
 - **Supported platforms**: Windows x64, Linux x64, macOS x64/arm64
 
 ## Installation

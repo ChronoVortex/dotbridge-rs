@@ -39,11 +39,11 @@ fn main() {
         Ok(s) if s.success() => {
             let config = r#"{
   "runtimeOptions": {
-    "tfm": "net8.0",
+    "tfm": "net10.0",
     "rollForward": "Major",
     "framework": {
       "name": "Microsoft.NETCore.App",
-      "version": "8.0.0"
+      "version": "10.0.0"
     }
   }
 }"#;
@@ -64,7 +64,7 @@ fn main() {
         Err(e) => {
             println!(
                 "cargo:warning=dotnet not found ({e}). \
-                 Install .NET SDK 8.0+ to enable C# compilation."
+                 Install .NET SDK 10.0+ to enable C# compilation."
             );
         }
     }
